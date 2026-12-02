@@ -1,0 +1,1 @@
+{"id":"integratedrpgsystem","name":"IntegratedRpgSystem","version":"2.0.0","description":"Cross-server queue, player data, and Pterodactyl-driven minigame scaling.","authors":["Greg"],"dependencies":[],"main":"com.greg.rpg.integrated.velocity.IntegratedRpgSystem"}
